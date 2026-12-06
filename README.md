@@ -16,7 +16,7 @@ It starts small and honest: one entry, my own. The Duo is new and most of what e
 
 Shipping apps that do something real with the second screen.
 
-- **[Remio Remote Desktop](https://apps.apple.com/app/id6759306575)** - Remote desktop for a Mac, Windows PC or Linux computer. Stand the Duo half-open and the computer sits on the top screen with a keyboard on the bottom one; open it, fold it or close it and the session keeps going on whichever screen is lit.
+- **[Remio Remote Desktop](https://apps.apple.com/app/id6759306575)** - Remote desktop for a Mac, Windows PC or Linux computer. Stand the Duo half-open and the computer sits on the top screen with a keyboard on the bottom one; open it, fold it or close it and the session carries on without reconnecting.
 
 ## Sample code
 
