@@ -16,7 +16,7 @@ It starts small and honest: one entry, my own. The Duo is new and most of what e
 
 Shipping apps that do something real with the second screen.
 
-*Nothing here yet. If you have shipped one, this section is waiting for you.*
+- **[Sidefill](https://apps.apple.com/app/id6830004679)** — An iOS Safari extension for the iPhone Duo outer display that lays out phone-width web pages across the full width right under Safari's side controls and moves links, menus, and buttons back into tappable reach ($1.99 one-time purchase).
 
 ## Sample code
 
